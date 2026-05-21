@@ -29,6 +29,7 @@ Clone the repository:
 ```bash
 git clone https://github.com/your-username/ai-mc-protein.git
 cd ai-mc-protein
+```
 
 ---
 
@@ -37,14 +38,14 @@ cd ai-mc-protein
 ```bash
 python3 -m venv venv
 source venv/bin/activate
-
+```
 ---
 
 ## Install dependencies
 
 ```bash
 pip install numpy pandas matplotlib scikit-learn joblib
-
+```
 ---
 
 ## How to run
@@ -53,17 +54,17 @@ Generate Dataset
 
 ```bash
 python run_simulation.py
-
+```
 Train machine learning model
 
 ```bash
 python -m ml.train
-
+```
 Run hybrid AI simulation
 
 ```bash
 python hybrid_simulation.py
-
+```
 ---
 
 ## How it works
